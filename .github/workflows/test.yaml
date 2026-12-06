@@ -100,7 +100,7 @@ jobs:
       - run: |
           sudo apt-get update -y && sudo apt-get install -y tree ruby-rubygems docutils
       - name: Install styles
-        uses: canonical/documentation-style-guide@705da792f4baf51dfeebb70990f43cc04359cdcd # main
+        uses: canonical/documentation-style-guide@d06e22177cb3c68a8b4653f5abe12e24f353c8ec # main
       - name: Resolve Vale file paths
         id: resolve_vale_files
         run: |
