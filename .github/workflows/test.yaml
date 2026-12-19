@@ -379,7 +379,7 @@ jobs:
         run: |
           curl -fLsSo .licenserc.yaml https://raw.githubusercontent.com/${{ job.workflow_repository }}/${{ job.workflow_sha }}/.github/files/.licenserc.yaml
       - name: Check license headers
-        uses: apache/skywalking-eyes/header@efe45bd3b405b0cf90480d96a405f4c65902b264 # main
+        uses: apache/skywalking-eyes/header@45b701130730bff3124c5dfdd767cb81a6bd058f # main
         with:
           config: .licenserc.yaml
   lib-check:
