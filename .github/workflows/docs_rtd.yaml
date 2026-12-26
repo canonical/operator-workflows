@@ -49,15 +49,15 @@ jobs:
     name: Check removed URLs
     needs: check-makefile
     if: ${{ needs.check-makefile.outputs.makefile-exists == 'true' }}
-    uses: canonical/sphinx-stack/.github/workflows/check-removed-urls.yml@b24a9e2fa68a468ae30630135792973f6831ef75  # main
+    uses: canonical/sphinx-stack/.github/workflows/check-removed-urls.yml@3e0c1110b90ef5e5d23082c00de9da0faeb7da1d  # main
   markdown-style-checks:
     name: Markdown style checks
     needs: check-makefile
     if: ${{ needs.check-makefile.outputs.makefile-exists == 'true' }}
-    uses: canonical/sphinx-stack/.github/workflows/markdown-style-checks.yml@b24a9e2fa68a468ae30630135792973f6831ef75  # main
+    uses: canonical/sphinx-stack/.github/workflows/markdown-style-checks.yml@3e0c1110b90ef5e5d23082c00de9da0faeb7da1d  # main
   sphinx-python-dependency-build-checks:
     name: Sphinx and Python dependency build checks
     needs: check-makefile
     if: ${{ needs.check-makefile.outputs.makefile-exists == 'true' && inputs.enable-sphinx-python-dependency-build-checks }}
-    uses: canonical/sphinx-stack/.github/workflows/sphinx-python-dependency-build-checks.yml@b24a9e2fa68a468ae30630135792973f6831ef75  # main
+    uses: canonical/sphinx-stack/.github/workflows/sphinx-python-dependency-build-checks.yml@3e0c1110b90ef5e5d23082c00de9da0faeb7da1d  # main
 
